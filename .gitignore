@@ -1,0 +1,1 @@
+# Cocos Creator ignore patterns\n# Ignore build files\nbuild/\n# Ignore temporary files\ntmp/\n# Ignore the .cache folder\n.cache/\n# Ignore other directories\nassets/\n# Ignore project settings files\nsettings/\n# Ignore lock files\n*.lock\n# Ignore log files\n*.log\n# Ignore local config files\n*.local\n# Ignore user config files\n*.user\n# Ignore the .idea folder\n.idea/
